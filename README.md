@@ -4,11 +4,11 @@
 
 <br />
 
-<h2 align="center">Ren · Frontend &amp; Fullstack Developer</h2>
+<h2 align="center">Ren · Frontend Developer</h2>
 
 <p align="center">
-  Делаю быстрые и минималистичные веб-приложения — от интерфейса до бэкенда и десктопных клиентов.<br />
-  <sub>Москва &nbsp;·&nbsp; Angular 21 &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Rust / Axum &nbsp;·&nbsp; Electron</sub>
+  Делаю быстрые, минималистичные и удобные веб-интерфейсы.<br />
+  <sub>Москва &nbsp;·&nbsp; Angular 21 &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; SCSS &nbsp;·&nbsp; PWA</sub>
 </p>
 
 <p align="center">
