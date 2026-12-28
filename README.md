@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.gif?v=7" alt="Recro — Ren4ik7284" width="100%" />
+  <img src="./assets/banner.gif?v=8" alt="Recro — Ren4ik7284" width="100%" />
 </div>
 
 <br />
@@ -19,32 +19,20 @@
 
 ---
 
-## Recro
-
-Флагманский проект — собственный музыкальный плеер без лишнего шума.
-
-- **Web**: [recro-player.ru](https://recro-player.ru) · [recro-player.vercel.app](https://recro-player.vercel.app)
-- **Desktop**: [Windows Setup / Portable (.exe)](https://github.com/Ren4ik7284/Recro/releases/latest) · Linux AppImage / DEB
-- **Стек**: `Rust / Axum` · `Angular 21` · `SQLite + Turso` · `Electron` · `Argon2id`
-- **Фичи**: «Моя Волна», чарты, синхронные тексты, оффлайн-кэш, импорт медиатеки (VK / Яндекс / Spotify / CSV), 4K-обои
-
----
-
 ## Проекты
 
-| Проект | Стек | Описание |
-| :--- | :--- | :--- |
-| **[Recro](https://github.com/Ren4ik7284/Recro)** | `Angular` `Rust` `Electron` | Музыкальный веб- и десктоп-плеер |
-| **[SamuraiWorld](https://github.com/Ren4ik7284/SamuraiWorld)** | `TypeScript` | Интерактивный веб-проект |
-| **[password-manager](https://github.com/Ren4ik7284/password-manager)** | `CSS` `JS` | Интерфейс менеджера паролей |
-| **[mamologia](https://github.com/Ren4ik7284/mamologia)** | `TypeScript` | Фронтенд-приложение |
-| **[microservice](https://github.com/Ren4ik7284/microservice)** | `TypeScript` | Эксперименты с микросервисами |
+| Проект | Стек | Статус | Описание | Ссылки |
+| :--- | :--- | :---: | :--- | :--- |
+| **Recro** ★ | `Angular 21` `TypeScript` `Rust` | `LIVE` | Музыкальный плеер: «Моя Волна», чарты, караоке-тексты, оффлайн-кэш, импорт медиатеки, 4K-обои | [Сайт](https://recro-player.ru) · [Релизы](https://github.com/Ren4ik7284/Recro/releases/latest) · [Код](https://github.com/Ren4ik7284/Recro) |
+| **SamuraiWorld** | `TypeScript` | `PUBLIC` | Интерактивный веб-проект | [Код](https://github.com/Ren4ik7284/SamuraiWorld) |
+| **password-manager** | `CSS` `JS` | `PUBLIC` | Интерфейс менеджера паролей | [Код](https://github.com/Ren4ik7284/password-manager) |
+| **mamologia** | `TypeScript` | `PUBLIC` | Фронтенд-приложение | [Код](https://github.com/Ren4ik7284/mamologia) |
+| **microservice** | `TypeScript` | `PUBLIC` | Сервисная архитектура (серия из 3 репо) | [Код](https://github.com/Ren4ik7284/microservice) |
 
 ---
 
 ## Статистика
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ren4ik7284&show_icons=true&hide_border=true&bg_color=0b0b18&title_color=fafafa&text_color=a2a8c8&icon_color=9b94e6&ring_color=7c74d6" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ren4ik7284&layout=compact&hide_border=true&bg_color=0b0b18&title_color=fafafa&text_color=a2a8c8" alt="Top Languages" />
-</p>
+<div align="center">
+  <img src="./assets/stats.svg?v=8" alt="GitHub Stats" width="100%" />
+</div>
