@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-label="Tech Stack">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect width="1200" height="264" rx="16" fill="#0d0d11"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="262.5" rx="15.25" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.5"/>
+  <text x="40" y="42" class="mono" font-size="11" font-weight="700" letter-spacing="1.6" fill="#71717a">03 // TECH STACK</text>
+  <line x1="40" y1="56" x2="1160" y2="56" stroke="#27272a" stroke-width="1"/>
+  <text x="40" y="88" class="mono" font-size="11" font-weight="700" letter-spacing="1.4" fill="#fafafa">FRONTEND</text>
+  <line x1="40" y1="98" x2="285" y2="98" stroke="#27272a" stroke-width="1"/>
+  <circle cx="44" cy="118" r="2" fill="#71717a"/>
+  <text x="54" y="122" class="sans" font-size="13.5" fill="#d4d4d8">Angular 21</text>
+  <circle cx="44" cy="144" r="2" fill="#71717a"/>
+  <text x="54" y="148" class="sans" font-size="13.5" fill="#d4d4d8">TypeScript</text>
+  <circle cx="44" cy="170" r="2" fill="#71717a"/>
+  <text x="54" y="174" class="sans" font-size="13.5" fill="#d4d4d8">SCSS / Tailwind</text>
+  <circle cx="44" cy="196" r="2" fill="#71717a"/>
+  <text x="54" y="200" class="sans" font-size="13.5" fill="#d4d4d8">Signals / RxJS</text>
+  <circle cx="44" cy="222" r="2" fill="#71717a"/>
+  <text x="54" y="226" class="sans" font-size="13.5" fill="#d4d4d8">PWA & Service Worker</text>
+  <text x="325" y="88" class="mono" font-size="11" font-weight="700" letter-spacing="1.4" fill="#fafafa">BACKEND</text>
+  <line x1="325" y1="98" x2="570" y2="98" stroke="#27272a" stroke-width="1"/>
+  <circle cx="329" cy="118" r="2" fill="#71717a"/>
+  <text x="339" y="122" class="sans" font-size="13.5" fill="#d4d4d8">Rust / Axum</text>
+  <circle cx="329" cy="144" r="2" fill="#71717a"/>
+  <text x="339" y="148" class="sans" font-size="13.5" fill="#d4d4d8">Node.js</text>
+  <circle cx="329" cy="170" r="2" fill="#71717a"/>
+  <text x="339" y="174" class="sans" font-size="13.5" fill="#d4d4d8">REST APIs</text>
+  <circle cx="329" cy="196" r="2" fill="#71717a"/>
+  <text x="339" y="200" class="sans" font-size="13.5" fill="#d4d4d8">Async / Tokio</text>
+  <circle cx="329" cy="222" r="2" fill="#71717a"/>
+  <text x="339" y="226" class="sans" font-size="13.5" fill="#d4d4d8">Rate Limiting</text>
+  <text x="610" y="88" class="mono" font-size="11" font-weight="700" letter-spacing="1.4" fill="#fafafa">DATA & AUTH</text>
+  <line x1="610" y1="98" x2="855" y2="98" stroke="#27272a" stroke-width="1"/>
+  <circle cx="614" cy="118" r="2" fill="#71717a"/>
+  <text x="624" y="122" class="sans" font-size="13.5" fill="#d4d4d8">SQLite / FTS5</text>
+  <circle cx="614" cy="144" r="2" fill="#71717a"/>
+  <text x="624" y="148" class="sans" font-size="13.5" fill="#d4d4d8">Turso (libSQL)</text>
+  <circle cx="614" cy="170" r="2" fill="#71717a"/>
+  <text x="624" y="174" class="sans" font-size="13.5" fill="#d4d4d8">Argon2id / JWT</text>
+  <circle cx="614" cy="196" r="2" fill="#71717a"/>
+  <text x="624" y="200" class="sans" font-size="13.5" fill="#d4d4d8">Email Verification</text>
+  <circle cx="614" cy="222" r="2" fill="#71717a"/>
+  <text x="624" y="226" class="sans" font-size="13.5" fill="#d4d4d8">Cloud Sync</text>
+  <text x="895" y="88" class="mono" font-size="11" font-weight="700" letter-spacing="1.4" fill="#fafafa">INFRA & DESKTOP</text>
+  <line x1="895" y1="98" x2="1140" y2="98" stroke="#27272a" stroke-width="1"/>
+  <circle cx="899" cy="118" r="2" fill="#71717a"/>
+  <text x="909" y="122" class="sans" font-size="13.5" fill="#d4d4d8">Electron (Win/Linux)</text>
+  <circle cx="899" cy="144" r="2" fill="#71717a"/>
+  <text x="909" y="148" class="sans" font-size="13.5" fill="#d4d4d8">Docker / Caddy</text>
+  <circle cx="899" cy="170" r="2" fill="#71717a"/>
+  <text x="909" y="174" class="sans" font-size="13.5" fill="#d4d4d8">Linux / NixOS</text>
+  <circle cx="899" cy="196" r="2" fill="#71717a"/>
+  <text x="909" y="200" class="sans" font-size="13.5" fill="#d4d4d8">Vercel Edge</text>
+  <circle cx="899" cy="222" r="2" fill="#71717a"/>
+  <text x="909" y="226" class="sans" font-size="13.5" fill="#d4d4d8">Git / CI</text>
+</svg>
