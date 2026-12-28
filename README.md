@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.gif?v=8" alt="Recro — Ren4ik7284" width="100%" />
+  <img src="./assets/banner.gif?v=9" alt="Recro — Ren4ik7284" width="100%" />
 </div>
 
 <br />
@@ -23,11 +23,11 @@
 
 | Проект | Стек | Статус | Описание | Ссылки |
 | :--- | :--- | :---: | :--- | :--- |
-| **Recro** ★ | `Angular 21` `TypeScript` `Rust` | `LIVE` | Музыкальный плеер: «Моя Волна», чарты, караоке-тексты, оффлайн-кэш, импорт медиатеки, 4K-обои | [Сайт](https://recro-player.ru) · [Релизы](https://github.com/Ren4ik7284/Recro/releases/latest) · [Код](https://github.com/Ren4ik7284/Recro) |
-| **SamuraiWorld** | `TypeScript` | `PUBLIC` | Интерактивный веб-проект | [Код](https://github.com/Ren4ik7284/SamuraiWorld) |
-| **password-manager** | `CSS` `JS` | `PUBLIC` | Интерфейс менеджера паролей | [Код](https://github.com/Ren4ik7284/password-manager) |
-| **mamologia** | `TypeScript` | `PUBLIC` | Фронтенд-приложение | [Код](https://github.com/Ren4ik7284/mamologia) |
-| **microservice** | `TypeScript` | `PUBLIC` | Сервисная архитектура (серия из 3 репо) | [Код](https://github.com/Ren4ik7284/microservice) |
+| **[Recro](https://github.com/Ren4ik7284/Recro)** | `Angular 21` `TypeScript` | `LIVE` | Музыкальный плеер: «Моя Волна», чарты, караоке-тексты, импорт, 4K-обои | [Сайт](https://recro-player.ru) · [Релизы](https://github.com/Ren4ik7284/Recro/releases/latest) |
+| **[SamuraiWorld](https://github.com/Ren4ik7284/SamuraiWorld)** | `TypeScript` | `PUBLIC` | Интерактивный веб-проект | [Код](https://github.com/Ren4ik7284/SamuraiWorld) |
+| **[password-manager](https://github.com/Ren4ik7284/password-manager)** | `CSS` `JS` | `PUBLIC` | Интерфейс менеджера паролей | [Код](https://github.com/Ren4ik7284/password-manager) |
+| **[mamologia](https://github.com/Ren4ik7284/mamologia)** | `TypeScript` | `PUBLIC` | Фронтенд-приложение | [Код](https://github.com/Ren4ik7284/mamologia) |
+| **[microservice](https://github.com/Ren4ik7284/microservice)** | `TypeScript` | `PUBLIC` | Серия из 3 сервисных репозиториев | [Код](https://github.com/Ren4ik7284/microservice) |
 
 ---
 
