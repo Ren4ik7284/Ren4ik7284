@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.png?v=6" alt="Recro — Ren4ik7284" width="100%" />
+  <img src="./assets/banner.gif?v=7" alt="Recro — Ren4ik7284" width="100%" />
 </div>
 
 <br />
