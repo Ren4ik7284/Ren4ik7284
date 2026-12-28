@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://recro-player.ru">
-    <img src="./assets/profile.webp?v=10" alt="Ren4ik7284 — Frontend Developer" width="100%" />
+    <img src="./assets/profile.webp?v=11" alt="Ren4ik7284 — Frontend Developer" width="100%" />
   </a>
 </div>
 
